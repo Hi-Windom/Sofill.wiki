@@ -12,6 +12,8 @@
     --SCC-Blue-Windom_2: #3a83ba;
     /* 巴枀紫 */
     --SCC-Purple-Soledar: #912997;
+    /* 巴枀灰 */
+    --SCC-Gray-Soledar: #585858;
     /* 火萝粉 */
     --SCC-Pink-Firole: #ff3399;
     /*  火萝红 */
