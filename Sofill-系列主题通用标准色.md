@@ -1,4 +1,4 @@
-## Sofill 主题通用标准色
+## 绛亽标准色
 
 <pre><code class="language-css">    /* 绛亽色 */
     --SCColor: #484550;
