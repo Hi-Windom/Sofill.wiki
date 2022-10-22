@@ -33,6 +33,7 @@
     /* 一八六战略蓝 */
     --SCC-Blue-186: #494bc3;
     /* 绛亽束彖园络管理系统内部代号：[ Hellise Potter ]（赫礼斯叵特） */
+    --SCC-Blue-HellisePotter: #1F1FBA;
     --SCC-Yellow-HellisePotter: #f4f400;
     --SCC-Gray-HellisePotter: #dee3f4;
     /* 云上高组 */
